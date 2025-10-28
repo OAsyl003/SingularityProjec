@@ -1,0 +1,4 @@
+Book{title='Pride and Prejudice', author='Jane Austen', isbn='978-3-16-148410-3', year=1813, quantity=2, whom='Pup'}
+Book{title='Pride and Prejudice', author='Jane Austen', isbn='978-3-16-148410-3', year=1813, quantity=2, whom='Pup'}
+Book{title='Pride and Prejudice', author='Jane Austen', isbn='978-3-16-148410-3', year=1813, quantity=2, whom='Pup'}
+Book{title='Pride and Prejudice', author='Jane Austen', isbn='978-3-16-148410-3', year=1813, quantity=2, whom='Pup'}
